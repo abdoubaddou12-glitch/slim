@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { useApp } from '../store/AppContext';
+import { useApp } from '../store/AppContext.tsx';
 import { Trash2, Plus, Minus, ArrowRight, ShoppingBag } from 'lucide-react';
 
 interface CartProps {
@@ -53,7 +53,7 @@ const Cart: React.FC<CartProps> = ({ onCheckout, onBack }) => {
                   <div className="flex items-center border rounded-lg bg-gray-50">
                     <button onClick={() => addToCart(item)} className="p-2 hover:text-emerald-600 transition-colors"><Plus size={16} /></button>
                     <span className="w-8 text-center font-bold">{item.quantity}</span>
-                    <button className="p-2 hover:text-red-500 transition-colors"><Minus size={16} /></button>
+                    <button onClick={() => {}} className="p-2 hover:text-red-500 transition-colors"><Minus size={16} /></button>
                   </div>
                   <button onClick={() => removeFromCart(item.id)} className="text-red-500 hover:bg-red-50 p-2 rounded-lg transition-colors">
                     <Trash2 size={20} />

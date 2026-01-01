@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { ShoppingCart, User, Search, Menu, Home, Smartphone, Car, Package } from 'lucide-react';
-import { useApp } from '../store/AppContext';
+import { useApp } from '../store/AppContext.tsx';
 
 interface NavbarProps {
   onNavigate: (view: 'home' | 'cart' | 'admin') => void;

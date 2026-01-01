@@ -1,12 +1,11 @@
 
 import React, { useState } from 'react';
-import { AppProvider } from './store/AppContext';
-import Navbar from './components/Navbar';
-import Storefront from './pages/Storefront';
-import Cart from './pages/Cart';
-import Checkout from './pages/Checkout';
-import AdminDashboard from './pages/AdminDashboard';
-// Fix: Import Facebook and Smartphone icons to resolve "Cannot find name" errors on lines 70 and 71
+import { AppProvider } from './store/AppContext.tsx';
+import Navbar from './components/Navbar.tsx';
+import Storefront from './pages/Storefront.tsx';
+import Cart from './pages/Cart.tsx';
+import Checkout from './pages/Checkout.tsx';
+import AdminDashboard from './pages/AdminDashboard.tsx';
 import { CheckCircle, Facebook, Smartphone } from 'lucide-react';
 
 const AppContent: React.FC = () => {

@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { useApp } from '../store/AppContext';
+import { useApp } from '../store/AppContext.tsx';
 import { 
   LayoutDashboard, ShoppingBag, Settings, PieChart, Users, 
   PlusCircle, Trash2, ExternalLink, Database, Globe, 

@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { useApp } from '../store/AppContext';
+import { useApp } from '../store/AppContext.tsx';
 import { CheckCircle, Truck, ShieldCheck, CreditCard } from 'lucide-react';
 
 interface CheckoutProps {
